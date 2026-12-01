@@ -22,3 +22,20 @@
 .hero-intro p{font-size:14px;line-height:1.75;color:#59665d;margin:0 0 12px}
 .hero-intro .hero-affirmation{margin-top:16px;color:var(--sage-dark)}
 @media(max-width:680px){.hero-intro p{font-size:13px;margin-bottom:10px}}
+
+
+/* Calendário do Advento: vista por temas e vista em grelha */
+.calendar-view-controls{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin:0 auto 24px;text-align:center}
+.calendar-view-controls p{margin:0;color:var(--muted);font-size:12px}
+.calendar-list{max-width:850px;margin:0 auto}
+.calendar-list-category{padding:18px 0;border-bottom:1px solid #e8ede6}
+.calendar-list-category h3{font-family:"Playfair Display",serif;font-size:23px;font-weight:500;color:var(--sage-dark);margin:0 0 12px}
+.calendar-list-days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.calendar-list-day{display:grid;grid-template-columns:38px 1fr auto;align-items:center;gap:10px;text-align:left;padding:10px 12px;border:1px solid #e6ebe4;border-radius:10px;background:var(--cream);color:var(--ink);cursor:pointer;min-width:0}
+.calendar-list-day:hover:not(:disabled){border-color:var(--sage);background:#f0f3ed}
+.calendar-list-day:disabled{opacity:.65;cursor:not-allowed;background:#f7f7f5}
+.list-day-number{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--sage-light);color:var(--sage-dark);font-family:"Playfair Display",serif;font-size:18px}
+.list-day-title{font-size:12px;font-weight:600;line-height:1.35}
+.list-day-status{font-size:9px;color:var(--sage);text-transform:uppercase;letter-spacing:.5px;white-space:nowrap}
+.calendar-list-day:disabled .list-day-status{color:#929a91}
+@media(max-width:680px){.calendar-view-controls{flex-direction:column;gap:8px}.calendar-list-category h3{font-size:21px}.calendar-list-days{grid-template-columns:1fr}.calendar-list-day{grid-template-columns:36px 1fr auto;padding:9px}.list-day-title{font-size:11px}.list-day-status{font-size:8px}}
