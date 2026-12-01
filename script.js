@@ -1,39 +1,51 @@
 const exercises = [
-["Respiração tranquila","Sente-se ou deite-se numa posição confortável. Inspire suavemente pelo nariz e deixe o ar sair devagar, sem forçar. Repita durante 1 a 2 minutos.","Deixe os ombros e a mandíbula descontraírem. O objetivo é respirar com conforto, não encher os pulmões ao máximo."],
-["Pausa de relaxamento","Faça uma pausa de dois minutos. Repare no apoio dos pés, das costas e das mãos. Permita que o corpo fique pesado e apoiado.","Não precisa de mudar nada. Apenas observe as sensações."],
-["Soltar a mandíbula","Inspire naturalmente. Ao expirar, deixe os dentes desencostarem e a língua repousar suavemente na boca. Repita cinco vezes.","A face, a respiração e o pavimento pélvico podem acompanhar-se na gestão da tensão."],
-["Respiração lateral","Coloque as mãos nas costelas. Inspire suavemente e sinta uma expansão confortável para os lados; expire sem empurrar o ar.","Mantenha o movimento pequeno e confortável."],
-["Consciência do apoio","Deitada ou sentada, observe os pontos do corpo que estão apoiados. Faça três respirações lentas sem prender o ar.","Escolha uma posição que não provoque dor."],
-["Relaxar os ombros","Eleve os ombros suavemente ao inspirar e deixe-os descer ao expirar. Repita quatro vezes, sem esforço.","Evite movimentos bruscos ou exagerados."],
-["Pavimento pélvico: perceber","Imagine a região do pavimento pélvico a amolecer e a repousar durante a expiração. Não faça força para baixo.","É uma proposta de consciência e relaxamento, não um exercício de empurrar."],
-["Movimento suave da bacia","Sentada numa cadeira, faça pequenos movimentos da bacia para a frente e para trás, dentro de uma amplitude confortável.","Repita lentamente durante cerca de 30 segundos."],
-["Respirar e pausar","Faça cinco ciclos de inspiração e expiração confortáveis. No fim de cada expiração, deixe surgir uma pausa natural, sem prender a respiração.","Se sentir tonturas, volte à respiração habitual."],
-["Alongar os braços","Eleve os braços apenas até onde for confortável e depois deixe-os descer lentamente. Repita três vezes.","Não force os ombros nem provoque dor."],
-["Relaxamento de mãos","Feche as mãos suavemente e depois abra os dedos, deixando-os relaxar. Repita cinco vezes.","Use pouca força; o movimento deve ser agradável."],
-["Expiração prolongada","Inspire naturalmente e deixe a expiração durar um pouco mais, sem soprar nem fazer força. Repita cinco vezes.","Se não for confortável, respire normalmente."],
-["Pausa consciente","Durante um minuto, observe três coisas que vê, dois sons que ouve e uma sensação de apoio do corpo.","Uma pequena pausa também é cuidado."],
-["Mobilidade da coluna","Sentada, arredonde ligeiramente as costas e regresse à posição confortável. Faça quatro repetições lentas.","Mantenha o movimento pequeno e sem dor."],
-["Descanso lateral","Deite-se de lado com almofadas a apoiar a cabeça e os joelhos. Permaneça assim durante um minuto, respirando naturalmente.","Ajuste os apoios para se sentir confortável."],
-["Perceber sem contrair","Ao inspirar e expirar, observe a região pélvica sem tentar contrair. Permita que a musculatura descanse.","Nem sempre é necessário fazer contrações; a capacidade de relaxar também é importante."],
-["Movimento dos tornozelos","Sentada ou deitada, mova os pés suavemente para cima e para baixo durante 30 segundos.","Faça o movimento sem pressa."],
-["Respiração com as mãos","Pouse uma mão no peito e outra na barriga. Observe o movimento natural durante seis respirações, sem tentar controlá-lo.","Não existe uma forma única ou perfeita de respirar."],
-["Alongamento confortável","Escolha um alongamento suave que já conheça e mantenha-o apenas enquanto for confortável, respirando normalmente.","Não faça alongamentos novos se tiver dor ou indicação para os evitar."],
-["Momento de ligação","Reserve alguns minutos para estar presente com o seu bebé ou criança: olhar, falar, cantar ou fazer uma pausa tranquila em conjunto.","Siga os sinais e o conforto da criança."],
-["Pausa de hidratação","Beba um copo de água com calma e aproveite para relaxar os ombros e respirar naturalmente.","Um gesto simples para cuidar de si."],
-["Relaxar antes de dormir","Diminua o ritmo, encontre uma posição confortável e faça algumas respirações naturais, deixando o corpo repousar.","Não precisa de atingir um estado específico de relaxamento."],
-["Gratidão pelo corpo","Pense numa coisa que o seu corpo lhe permitiu fazer hoje. Respire naturalmente durante alguns instantes.","Faça este exercício sem julgamento."],
-["O seu momento de cuidado","Escolha a proposta de que mais gostou neste calendário e repita-a, adaptando-a ao seu conforto.","Se tiver sintomas ou dúvidas clínicas, procure uma avaliação individual."]
+  ["Respiração diafragmática","Deita-te confortavelmente, com os joelhos dobrados e os pés apoiados. Coloca uma mão no peito e outra no abdómen. Inspira suavemente pelo nariz, observando o movimento natural do abdómen, e deixa o ar sair sem esforço. Repete durante 1 a 2 minutos.","Não precisas de respirar fundo nem de controlar o movimento. Procura conforto; se sentires tonturas ou desconforto, retoma a respiração habitual."],
+  ["Conhecer os sinais do corpo","Faz uma pausa e observa como te sentes hoje: energia, tensão, conforto e respiração. Não precisas de alterar nada; basta reconhecer o que o corpo te está a comunicar.","Não há respostas certas ou erradas. A observação é o primeiro passo para conheceres melhor o teu corpo."],
+  ["O pavimento pélvico: onde fica?","O pavimento pélvico é um conjunto de músculos e tecidos na base da bacia. Hoje, procura identificar mentalmente esta região, sem contrair nem fazer força.","A consciência corporal não exige contrações. Se tiveres dor ou dúvidas, uma avaliação individual pode ajudar."],
+  ["Respiração lateral","Coloca as mãos nas costelas. Inspira suavemente e repara se sentes uma expansão confortável para os lados. Expira sem empurrar o ar. Repete algumas vezes.","Mantém o movimento natural e confortável, sem prender a respiração."],
+  ["Relaxar a mandíbula","Deixa os dentes desencostarem e a língua repousar suavemente na boca. Inspira e expira naturalmente, permitindo que a face descontraia.","Observa se consegues libertar alguma tensão, sem forçar."],
+  ["Pavimento pélvico: relaxar também importa","Ao respirar, dirige a atenção à região pélvica e imagina-a a repousar. Não empurres para baixo nem faças contrações voluntárias.","A capacidade de contrair e de relaxar é relevante. O exercício não substitui uma avaliação individual."],
+  ["Conhecer os hábitos da bexiga","Ao longo do dia, repara nos teus hábitos urinários: quando vais à casa de banho e se sentes urgência ou desconforto. Observa sem alterar deliberadamente a rotina.","Se existirem perdas, dor, ardor ou urgência frequente, procura aconselhamento de um profissional de saúde."],
+  ["Intestino: observar sem julgar","Pensa nos teus hábitos intestinais e observa se existe conforto, regularidade ou esforço. Se quiseres, regista dúvidas para conversar numa consulta.","Evita fazer força ou mudar hábitos de forma brusca. Sintomas persistentes merecem avaliação."],
+  ["Bexiga e intestino: escutar os sinais","Hoje, procura respeitar os sinais naturais do teu corpo e reserva tempo, privacidade e tranquilidade para as necessidades fisiológicas.","Não adies repetidamente a ida à casa de banho nem forces a evacuação. Em caso de sintomas, pede orientação clínica."],
+  ["Movimento suave da bacia","Sentada numa cadeira, faz pequenos movimentos da bacia para a frente e para trás, dentro de uma amplitude confortável. Repete lentamente durante cerca de 30 segundos.","O movimento deve ser suave e não provocar dor."],
+  ["Mobilidade da coluna","Sentada, arredonda ligeiramente as costas e regressa à posição confortável. Faz quatro repetições lentas, acompanhando o movimento com a respiração natural.","Mantém uma amplitude pequena e confortável."],
+  ["Movimentar os tornozelos","Sentada ou deitada, move os pés suavemente para cima e para baixo durante cerca de 30 segundos.","Faz o movimento sem pressa e interrompe se surgir dor."],
+  ["Gravidez: escutar as mudanças","Reserva um momento para observar como te sentes nesta fase: conforto, descanso, respiração e necessidades do dia. Escolhe uma pequena forma de te apoiares melhor.","Cada gravidez é diferente. Adapta as atividades às tuas indicações clínicas e pede orientação se tiveres dúvidas."],
+  ["Pós-parto: respeitar o teu ritmo","O pós-parto é um período de adaptação. Hoje, reconhece uma coisa de que precisas — descanso, apoio, informação ou tempo — e considera como a podes pedir.","A recuperação é individual. Não compares o teu percurso com o de outras pessoas."],
+  ["Uma posição de descanso","Experimenta deitar-te de lado com almofadas a apoiar a cabeça e os joelhos. Permanece assim durante um minuto, respirando naturalmente.","Ajusta os apoios ao teu conforto. Na gravidez, segue as recomendações da tua equipa de saúde."],
+  ["Pós-parto: quando pedir apoio","Pensa nas dúvidas que gostarias de esclarecer sobre recuperação, pavimento pélvico, cicatrizes, perdas urinárias ou dor. Anota-as para uma conversa com um profissional.","Não tens de normalizar dor, perdas ou desconforto. Uma avaliação pode ajudar a perceber o que se passa."],
+  ["Tempo de ligação com o bebé","Reserva alguns minutos para estar presente com o teu bebé: olhar, falar, cantar ou simplesmente partilhar uma pausa tranquila.","Segue os sinais do bebé e respeita sempre o seu conforto e segurança."],
+  ["Brincar e explorar o movimento","Se acompanhares uma criança, oferece-lhe um momento de brincadeira adequado à idade, num espaço seguro, deixando-a explorar ao seu ritmo.","A brincadeira deve ser supervisionada e adaptada à fase de desenvolvimento da criança."],
+  ["Observar o desenvolvimento","Hoje, observa uma conquista ou uma forma de explorar o mundo da criança que acompanhas. Valoriza o seu percurso, sem comparações.","Cada criança tem o seu ritmo. Se algo te preocupa, conversa com o pediatra ou fisioterapeuta."],
+  ["Uma pausa para ti","Faz uma pausa de um minuto. Repara no apoio dos pés, das costas e das mãos e deixa os ombros descontraírem.","Não precisas de mudar nada. Apenas oferece a ti própria um momento de atenção."],
+  ["Hidratação consciente","Bebe água com calma e aproveita este momento para fazer uma pausa e perceber como te sentes.","Um gesto simples pode ser um lembrete para cuidares de ti ao longo do dia."],
+  ["Uma surpresa para o teu bem-estar","Escolhe uma das propostas deste calendário de que tenhas gostado e reserva alguns minutos para a repetir, sempre de forma confortável.","A melhor proposta é aquela que respeita as tuas necessidades e o teu momento."],
+  ["Natal: agradecer ao corpo","Pensa numa coisa que o teu corpo te permitiu viver, sentir ou fazer este ano. Dá espaço a esse pensamento, sem julgamento.","O cuidado também passa por reconhecer o caminho percorrido."],
+  ["Natal: o teu compromisso de cuidado","Escolhe uma intenção simples para levares contigo: escutar mais o corpo, pedir ajuda quando precisas ou reservar tempo para ti e para a tua família.","Obrigada por acompanhares este calendário. Que o novo ano traga saúde, confiança e cuidado."]
+];
+
+const categories = [
+  { title: "Conhecer o corpo", days: [1, 2, 3] },
+  { title: "Respiração e pavimento pélvico", days: [4, 5, 6] },
+  { title: "Bexiga e intestino", days: [7, 8, 9] },
+  { title: "Movimento e consciência corporal", days: [10, 11, 12] },
+  { title: "Gravidez e pós-parto", days: [13, 14, 15, 16] },
+  { title: "Fisioterapia pediátrica e bebé", days: [17, 18, 19] },
+  { title: "Autocuidado e bem-estar", days: [20, 21] },
+  { title: "Surpresa especial", days: [22] },
+  { title: "Natal", days: [23, 24] }
 ];
 
 const grid = document.getElementById("calendar-grid");
+const list = document.getElementById("calendar-list");
+const listToggle = document.getElementById("calendar-list-toggle");
 const modal = document.getElementById("exercise-modal");
-const closeModal = () => { modal.classList.remove("open"); modal.setAttribute("aria-hidden","true"); };
+const closeModal = () => { modal.classList.remove("open"); modal.setAttribute("aria-hidden", "true"); };
 const now = new Date();
-const year = now.getFullYear();
-document.getElementById("year").textContent = year;
+document.getElementById("year").textContent = now.getFullYear();
 
 function isAvailable(day) {
-  // Calendário anual: as janelas abrem de 1 a 24 de dezembro.
   if (now.getMonth() > 11 || (now.getMonth() === 11 && now.getDate() >= 24)) return true;
   if (now.getMonth() === 11) return day <= now.getDate();
   return false;
@@ -45,18 +57,58 @@ function openExercise(day) {
   document.getElementById("modal-description").textContent = description;
   document.getElementById("modal-tip").textContent = tip;
   modal.classList.add("open");
-  modal.setAttribute("aria-hidden","false");
+  modal.setAttribute("aria-hidden", "false");
 }
-for (let day = 1; day <= 24; day++) {
+function makeDayButton(day, listMode = false) {
+  const [title] = exercises[day - 1];
+  const available = isAvailable(day);
   const button = document.createElement("button");
-  button.className = "calendar-day";
   button.type = "button";
-  button.innerHTML = `<span class="day-number">${day}</span><span class="day-label">${isAvailable(day) ? "Abrir exercício" : "Em breve"}</span>`;
-  button.disabled = !isAvailable(day);
-  button.setAttribute("aria-label", `Dia ${day}${isAvailable(day) ? ", abrir exercício" : ", ainda fechado"}`);
-  if (isAvailable(day)) button.addEventListener("click", () => openExercise(day));
-  grid.appendChild(button);
+  button.className = listMode ? "calendar-list-day" : "calendar-day";
+  button.disabled = !available;
+  button.setAttribute("aria-label", `Dia ${day}: ${title}${available ? "" : ", ainda fechado"}`);
+  if (listMode) {
+    const number = document.createElement("span");
+    number.className = "list-day-number";
+    number.textContent = String(day);
+    const name = document.createElement("span");
+    name.className = "list-day-title";
+    name.textContent = title;
+    const status = document.createElement("span");
+    status.className = "list-day-status";
+    status.textContent = available ? "Abrir surpresa" : "Em breve";
+    button.append(number, name, status);
+  } else {
+    const number = document.createElement("span");
+    number.className = "day-number";
+    number.textContent = String(day);
+    const label = document.createElement("span");
+    label.className = "day-label";
+    label.textContent = available ? "Abrir surpresa" : "Em breve";
+    button.append(number, label);
+  }
+  if (available) button.addEventListener("click", () => openExercise(day));
+  return button;
 }
+for (let day = 1; day <= 24; day++) grid.appendChild(makeDayButton(day));
+categories.forEach(category => {
+  const section = document.createElement("section");
+  section.className = "calendar-list-category";
+  const heading = document.createElement("h3");
+  heading.textContent = category.title;
+  const days = document.createElement("div");
+  days.className = "calendar-list-days";
+  category.days.forEach(day => days.appendChild(makeDayButton(day, true)));
+  section.append(heading, days);
+  list.appendChild(section);
+});
+listToggle.addEventListener("click", () => {
+  const showingList = list.hidden;
+  list.hidden = !showingList;
+  grid.hidden = showingList;
+  listToggle.textContent = showingList ? "Ver calendário em grelha" : "Ver todas em lista";
+  listToggle.setAttribute("aria-expanded", String(showingList));
+});
 document.getElementById("modal-close").addEventListener("click", closeModal);
 document.getElementById("modal-done").addEventListener("click", closeModal);
 modal.addEventListener("click", e => { if (e.target === modal) closeModal(); });
@@ -68,5 +120,6 @@ menuToggle.addEventListener("click", () => {
   menuToggle.setAttribute("aria-expanded", String(open));
 });
 nav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
-  nav.classList.remove("open"); menuToggle.setAttribute("aria-expanded","false");
+  nav.classList.remove("open");
+  menuToggle.setAttribute("aria-expanded", "false");
 }));
