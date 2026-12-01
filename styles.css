@@ -39,3 +39,11 @@
 .list-day-status{font-size:9px;color:var(--sage);text-transform:uppercase;letter-spacing:.5px;white-space:nowrap}
 .calendar-list-day:disabled .list-day-status{color:#929a91}
 @media(max-width:680px){.calendar-view-controls{flex-direction:column;gap:8px}.calendar-list-category h3{font-size:21px}.calendar-list-days{grid-template-columns:1fr}.calendar-list-day{grid-template-columns:36px 1fr auto;padding:9px}.list-day-title{font-size:11px}.list-day-status{font-size:8px}}
+
+
+/* Formulário de inscrição do Calendário do Advento */
+.advent-signup{max-width:760px;margin:0 auto 34px;padding:28px 30px;background:#f7f8f4;border:1px solid #e6ebe4;border-radius:18px;text-align:center}
+.advent-signup h3{margin:0 0 8px;color:var(--sage-dark);font-family:"Playfair Display",serif;font-size:25px;font-weight:500}
+.advent-signup>p{max-width:580px;margin:0 auto 18px;color:var(--muted);font-size:14px;line-height:1.65}
+.advent-signup .ml-embedded{max-width:100%;margin:0 auto}
+@media(max-width:680px){.advent-signup{padding:22px 16px;margin-bottom:28px}.advent-signup h3{font-size:22px}}
