@@ -1,3 +1,15 @@
+// O calendário só é apresentado através do link enviado no email de inscrição.
+const hasAdventAccess = new URLSearchParams(window.location.search).get("acesso") === "advento2026";
+const signupSection = document.getElementById("advent-signup");
+const calendarContent = document.getElementById("advent-calendar-content");
+if (hasAdventAccess) {
+  signupSection.hidden = true;
+  calendarContent.hidden = false;
+} else {
+  signupSection.hidden = false;
+  calendarContent.hidden = true;
+}
+
 const exercises = [
   ["Respiração diafragmática","Deita-te confortavelmente, com os joelhos dobrados e os pés apoiados. Coloca uma mão no peito e outra no abdómen. Inspira suavemente pelo nariz, observando o movimento natural do abdómen, e deixa o ar sair sem esforço. Repete durante 1 a 2 minutos.","Não precisas de respirar fundo nem de controlar o movimento. Procura conforto; se sentires tonturas ou desconforto, retoma a respiração habitual."],
   ["Conhecer os sinais do corpo","Faz uma pausa e observa como te sentes hoje: energia, tensão, conforto e respiração. Não precisas de alterar nada; basta reconhecer o que o corpo te está a comunicar.","Não há respostas certas ou erradas. A observação é o primeiro passo para conheceres melhor o teu corpo."],
