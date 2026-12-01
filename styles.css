@@ -17,3 +17,8 @@
 .about-training strong{color:var(--ink)}
 .about-content .about-closing{margin-top:30px;padding:18px 20px;background:#e4eae1;border-radius:12px;color:var(--sage-dark)!important;font-weight:600}
 @media(max-width:680px){.about-content .about-lead{font-size:17px!important}.about-training h3{font-size:21px}.about-training ul{font-size:12px}.about-contact{margin-bottom:24px}}
+
+/* Texto de apresentação da entrada */
+.hero-intro p{font-size:14px;line-height:1.75;color:#59665d;margin:0 0 12px}
+.hero-intro .hero-affirmation{margin-top:16px;color:var(--sage-dark)}
+@media(max-width:680px){.hero-intro p{font-size:13px;margin-bottom:10px}}
