@@ -1,0 +1,16 @@
+SITE RITA ABRUNHOS — FISIOTERAPIA PÉLVICA E PEDIÁTRICA
+
+COMO PUBLICAR NO NETLIFY
+1. Extraia o ficheiro ZIP para uma pasta no seu computador.
+2. Entre em https://app.netlify.com/ e abra o site/projeto que pretende substituir.
+3. Na área de Deploys, procure a zona de publicação manual (normalmente permite arrastar uma pasta).
+4. Arraste a pasta site_rita_fisioterapia para a zona de publicação. Se o Netlify pedir uma pasta de publicação, escolha a pasta que contém index.html.
+5. Aguarde que o deploy termine e abra o endereço do site para testar.
+
+IMPORTANTE
+- Não apague o site atual antes de confirmar que o novo está publicado e correto.
+- O calendário abre os dias de 1 a 24 de dezembro, de acordo com a data local do visitante.
+- Confirme os textos, serviços, qualificações, contactos e informação clínica antes de publicar.
+- As fotografias foram colocadas na pasta assets.
+- O botão WhatsApp usa o número 936378059 com indicativo de Portugal (+351).
+- Para alterar textos, edite index.html. Para alterar cores e apresentação, edite styles.css.
